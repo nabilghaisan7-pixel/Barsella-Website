@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)file:///C:/N.G/UIN/Club%20TI/UMKM/index.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jelajahi menu pilihan Senja Rasa — masakan rumahan, kopi, dan camilan hangat.">
+    <meta name="theme-color" content="#f8f6f1">
+    <title>Menu —Barsela X Guritno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer=""></script>
+    <link rel="icon" type="image/png" href="./images.png">
+  </head>
+  <body> 
+    <header class="site-header">
+      <a class="brand" href="file:///C:/N.G/UIN/Club%20TI/UMKM/index.html#" aria-label="Senja Rasa, beranda">
+        <img src="./images.png" alt="Logo Barsela X Guritno" class="brand-logo">
+        <span class="brand-name">Barsela<span> X Guritno</span></span>
+      </a>
+      <nav class="header-links" aria-label="Navigasi utama">
+        <a class="header-link" href="file:///C:/N.G/UIN/Club%20TI/UMKM/index.html#menu">Jelajahi menu</a>
+        <a class="header-link location-link" href="file:///C:/N.G/UIN/Club%20TI/UMKM/index.html#lokasi">Lokasi kami</a>
+      </nav>
+      <button class="cart-button" id="cart-open" type="button" aria-label="Buka keranjang">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.5L21 8H6"></path>
+          <circle cx="10" cy="20" r="1"></circle>
+          <circle cx="18" cy="20" r="1"></circle>
+        </svg>
+        <span>Keranjang</span>
+        <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Dimasak dengan hati,  setiap hari</p>
+          <h1 id="hero-title">Rasa hangat,<br>di setiap <em>suapan.</em></h1>
+          <p class="hero-description">
+            Temukan menu rumahan favoritmu, dibuat dari bahan segar dan resep yang selalu bikin rindu.
+          </p>
+          <a class="primary-link" href="file:///C:/N.G/UIN/Club%20TI/UMKM/index.html#menu">
+            Lihat menu
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 10h12m-5-5 5 5-5 5"></path>
+            </svg>
+          </a>
+          <div class="hero-note">
+            <span class="avatar-stack" aria-hidden="true">
+              <span>🍜</span><span>☕</span><span>🥐</span>
+            </span>
+            <span><strong>Favorit banyak orang</strong><br>Dibuat segar setiap hari</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-image" src="./index_files/photo-1547592180-85f173990554" alt="Semangkuk hidangan segar dengan sayuran dan rempah">
+          <div class="hero-sticker">
+            <span class="sticker-star" aria-hidden="true">✳</span>
+            <span>Rasa<br>rumah</span>
+          </div>
+          <div class="hero-caption">
+            <span class="caption-dot"></span>
+            <span>Fresh from our kitchen</span>
+          </div>
+        </div>
+        <div class="hero-decoration" aria-hidden="true">SR</div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">Dari dapur kami</p>
+            <h2 id="menu-title">Menu pilihan</h2>
+          </div>
+          <p class="menu-intro">Teman terbaik untuk menemani harimu.</p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="category-list" role="group" aria-label="Filter kategori menu">
+            <button class="category-button active" type="button" data-category="Semua">Semua menu</button>
+            <button class="category-button" type="button" data-category="Makanan">Makanan</button>
+            <button class="category-button" type="button" data-category="Minuman">Minuman</button>
+            <button class="category-button" type="button" data-category="Camilan">Camilan</button>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="8.8" cy="8.8" r="5.8"></circle>
+              <path d="m13 13 4 4"></path>
+            </svg>
+            <input id="menu-search" type="search" placeholder="Cari menu..." autocomplete="off">
+          </label>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite">
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/photo-1512058564366-18510be2db19" alt="Nasi dengan ayam panggang dan sayuran" loading="lazy">
+            <span class="popular-tag">Paling disuka</span>
+          </div>
+          <div class="card-content">
+            <p class="card-category">Makanan</p>
+            <h3 class="card-title">Nasi Ayam Rempah</h3>
+            <p class="card-description">Ayam panggang bumbu khas, nasi hangat, sambal matah.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;32.000</span>
+              <button class="add-button" type="button" data-add="nasi-ayam-rempah" aria-label="Tambah Nasi Ayam Rempah ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/photo-1473093295043-cdd812d0e601" alt="Pasta dengan saus krim dan herba" loading="lazy">
+            
+          </div>
+          <div class="card-content">
+            <p class="card-category">Makanan</p>
+            <h3 class="card-title">Pasta Saus Krim</h3>
+            <p class="card-description">Pasta al dente dengan saus krim jamur yang lembut.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;38.000</span>
+              <button class="add-button" type="button" data-add="pasta-saus-krim" aria-label="Tambah Pasta Saus Krim ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/photo-1461023058943-07fcbe16d735" alt="Segelas kopi susu dingin" loading="lazy">
+            <span class="popular-tag">Paling disuka</span>
+          </div>
+          <div class="card-content">
+            <p class="card-category">Minuman</p>
+            <h3 class="card-title">Kopi Susu Senja</h3>
+            <p class="card-description">Espresso pilihan, susu segar, manis gula aren.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;22.000</span>
+              <button class="add-button" type="button" data-add="kopi-susu-senja" aria-label="Tambah Kopi Susu Senja ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/photo-1484723091739-30a097e8f929" alt="Roti panggang dengan topping buah" loading="lazy">
+            
+          </div>
+          <div class="card-content">
+            <p class="card-category">Camilan</p>
+            <h3 class="card-title">Roti Panggang Madu</h3>
+            <p class="card-description">Roti sourdough panggang, madu hutan dan mentega.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;24.000</span>
+              <button class="add-button" type="button" data-add="roti-panggang-madu" aria-label="Tambah Roti Panggang Madu ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/photo-1547592180-85f173990554(1)" alt="Semangkuk soto hangat dengan sayuran" loading="lazy">
+            
+          </div>
+          <div class="card-content">
+            <p class="card-category">Makanan</p>
+            <h3 class="card-title">Soto Ayam Kampung</h3>
+            <p class="card-description">Kuah bening rempah, ayam suwir, dan taburan koya.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;29.000</span>
+              <button class="add-button" type="button" data-add="soto-ayam-kampung" aria-label="Tambah Soto Ayam Kampung ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/photo-1556679343-c7306c1976bc" alt="Minuman teh lemon dingin" loading="lazy">
+            
+          </div>
+          <div class="card-content">
+            <p class="card-category">Minuman</p>
+            <h3 class="card-title">Es Teh Lemon</h3>
+            <p class="card-description">Teh melati harum dengan lemon segar dan madu.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;18.000</span>
+              <button class="add-button" type="button" data-add="es-teh-lemon" aria-label="Tambah Es Teh Lemon ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/cara-membuat-pisang-goreng.webp" alt="Pisang goreng renyah dan hangat" loading="lazy">
+            <span class="popular-tag">Paling disuka</span>
+          </div>
+          <div class="card-content">
+            <p class="card-category">Camilan</p>
+            <h3 class="card-title">Pisang Goreng</h3>
+            <p class="card-description">Pisang pilihan berbalut adonan renyah, hangat tersaji.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;20.000</span>
+              <button class="add-button" type="button" data-add="pisang-goreng" aria-label="Tambah Pisang Goreng ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/photo-1515823064-d6e0c04616a7" alt="Matcha latte dengan lapisan susu" loading="lazy">
+            
+          </div>
+          <div class="card-content">
+            <p class="card-category">Minuman</p>
+            <h3 class="card-title">Matcha Latte</h3>
+            <p class="card-description">Matcha ceremonial Jepang dikocok dengan susu lembut.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;26.000</span>
+              <button class="add-button" type="button" data-add="matcha-latte" aria-label="Tambah Matcha Latte ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="menu-card">
+          <div class="card-image-wrap">
+            <img class="card-image" src="./index_files/dz8hst-es-milo.jpg" alt="Milo Dingin dengan gelas sedang" loading="lazy">
+            <span class="popular-tag">Paling disuka</span>
+          </div>
+          <div class="card-content">
+            <p class="card-category">Minuman</p>
+            <h3 class="card-title">Milo Dingin</h3>
+            <p class="card-description">Milo dingin dengan es batu dan susu kental dan manis.</p>
+            <div class="card-bottom">
+              <span class="card-price">Rp&nbsp;15.000</span>
+              <button class="add-button" type="button" data-add="Milo Dingin" aria-label="Tambah Milo Dingin ke keranjang">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article></div>
+        <p class="empty-state" id="empty-state" hidden="">Menu belum ditemukan. Coba kata kunci lain, ya.</p>
+      </section>
+
+      <section class="visit-banner" id="lokasi">
+        <div class="visit-icon" aria-hidden="true">☼</div>
+        <div>
+          <p class="eyebrow">Mampir yuk teman-teman!</p>
+          <h2>Secangkir hangat selalu menunggu kamu.</h2>
+          <p>Jl. Syiah Kuala, Lambaro Skep, Kec. Kuta Alam, Kota Banda Aceh, Aceh 23127 · Setiap hari, 09.00–22.00</p>
+        </div>
+        <a class="visit-link" href="https://maps.app.goo.gl/wVAWV2hPzuixRdoH7" target="_blank" rel="noreferrer">
+          Petunjuk arah <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="file:///C:/N.G/UIN/Club%20TI/UMKM/index.html#" aria-label="Senja Rasa, beranda">
+        <span class="brand-mark" aria-hidden="true">s.</span>
+        <span class="brand-name">Barsela<span> X Guritno</span></span>
+      </a>
+      <p>Dibuat dengan rasa, untuk setiap cerita.</p>
+      <span>© 2026 Barsela X Guritno</span>
+    </footer>
+    
+
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+      <div class="cart-dialog-header">
+        <div>
+          <p class="eyebrow">Pilihanmu</p>
+          <h2 id="cart-title">Keranjang</h2>
+        </div>
+        <button class="icon-button" id="cart-close" type="button" aria-label="Tutup keranjang">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty">
+        <span aria-hidden="true">🧺</span>
+        <p>Keranjangmu masih kosong.</p>
+        <small>Yuk, pilih menu yang kamu suka!</small>
+      </div>
+      <div class="cart-summary" id="cart-summary" hidden="">
+        <div class="total-row"><span>Total</span><strong id="cart-total">Rp&nbsp;0</strong></div>
+        <button class="checkout-button" id="checkout-button" type="button">Tunjukkan ke staf</button>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  
+
+</body></html>
