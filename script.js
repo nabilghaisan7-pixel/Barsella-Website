@@ -1,55 +1,5 @@
 const menuItems = [
   {
-    id: "nasi-ayam-rempah",
-    name: "Nasi Ayam Rempah",
-    category: "Makanan",
-    description: "Ayam panggang bumbu khas, nasi hangat, sambal matah.",
-    price: 32000,
-    image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=720&q=80",
-    alt: "Nasi dengan ayam panggang dan sayuran",
-    popular: true,
-  },
-  {
-    id: "pasta-saus-krim",
-    name: "Pasta Saus Krim",
-    category: "Makanan",
-    description: "Pasta al dente dengan saus krim jamur yang lembut.",
-    price: 38000,
-    image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=720&q=80",
-    alt: "Pasta dengan saus krim dan herba",
-    popular: false,
-  },
-  {
-    id: "kopi-susu-senja",
-    name: "Kopi Susu Senja",
-    category: "Minuman",
-    description: "Espresso pilihan, susu segar, manis gula aren.",
-    price: 22000,
-    image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=720&q=80",
-    alt: "Segelas kopi susu dingin",
-    popular: true,
-  },
-  {
-    id: "roti-panggang-madu",
-    name: "Roti Panggang Madu",
-    category: "Camilan",
-    description: "Roti sourdough panggang, madu hutan dan mentega.",
-    price: 24000,
-    image: "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=720&q=80",
-    alt: "Roti panggang dengan topping buah",
-    popular: false,
-  },
-  {
-    id: "soto-ayam-kampung",
-    name: "Soto Ayam Kampung",
-    category: "Makanan",
-    description: "Kuah bening rempah, ayam suwir, dan taburan koya.",
-    price: 29000,
-    image: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=720&q=80",
-    alt: "Semangkuk soto hangat dengan sayuran",
-    popular: false,
-  },
-  {
     id: "es-teh-lemon",
     name: "Es Teh Lemon",
     category: "Minuman",
@@ -58,16 +8,6 @@ const menuItems = [
     image: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=720&q=80",
     alt: "Minuman teh lemon dingin",
     popular: false,
-  },
-  {
-    id: "pisang-goreng",
-    name: "Pisang Goreng",
-    category: "Camilan",
-    description: "Pisang pilihan berbalut adonan renyah, hangat tersaji.",
-    price: 20000,
-    image: "https://wiratech.co.id/wp-content/uploads/2025/11/cara-membuat-pisang-goreng.webp",
-    alt: "Pisang goreng renyah dan hangat",
-    popular: true,
   },
   {
     id: "matcha-latte",
@@ -93,6 +33,102 @@ const menuItems = [
   
     
 ];
+
+const restoredMenuItems = [
+  ["mie-guritno", "Mie Guritno", "Makanan", 35000, "mie-guritno.png"],
+  ["mie-daging-rusa", "Mie Daging Rusa", "Makanan", 35000, "mie-daging-rusa.png"],
+  ["mie-tuna", "Mie Tuna", "Makanan", 30000, "Mie Tuna.png"],
+  ["mie-udang", "Mie Udang", "Makanan", 30000, "mie-udang.png"],
+  ["mie-daging-sapi", "Mie Daging Sapi", "Makanan", 30000, "mie-daging-sapi.png"],
+  ["mie-telur", "Mie Telur", "Makanan", 18000, "mie-telur.png"],
+  ["nasi-goreng", "Nasi Goreng", "Makanan", 20000, "01_Nasi_Goreng.png"],
+  ["nasi-ikan-dori", "Nasi Ikan Dori", "Makanan", 25000, "Nasi Ikan Dori.jpg"],
+  ["nasi-ikan-nila", "Nasi Ikan Nila", "Makanan", 25000, "Nasi Ikan Nila.jpg"],
+  ["nasi-ikan-lele", "Nasi Ikan Lele", "Makanan", 20000, "Nasi Ikan Lele.jpg"],
+  ["sop-bebek", "Sop Bebek", "Makanan", 25000, "sop bebek.jpg"],
+  ["mie-bangladesh", "Mie Bangladesh", "Makanan", 18000, "Mie Bangladesh.jpg"],
+  ["nasi-goreng-telur", "Nasi Goreng + Telur", "Makanan", 15000, "03_nasi_goreng_telur_mie.png"],
+  ["nasi-goreng-udang", "Nasi Goreng + Udang", "Makanan", 25000, "06_nasi_goreng_udang.png"],
+  ["nasi-goreng-rusa", "Nasi Goreng + Daging Sapi", "Makanan", 30000, "04_nasi_goreng_daging_rusuk.png"],
+  ["nasi-goreng-ayam", "Nasi Goreng + Ayam", "Makanan", 25000, "Nasi Goreng Ayam.png"],
+  ["nasi-goreng-seafood", "Nasi Goreng + Seafood", "Makanan", 25000, "Nasi Goreng Seafood.jpg"],
+  ["nasi-goreng-tuna", "Nasi Goreng + Tuna", "Makanan", 20000, "05_nasi_goreng_tuna.png"],
+  ["nasi-goreng-guritno", "Nasi Goreng + Guritno", "Makanan", 30000, "Nasi Goreng Guritno.jpg"],
+  ["nasi-goreng-spesial", "Nasi Goreng Spesial", "Makanan", 40000, "02_nasi_goreng_spesial.png"],
+  ["nasi-kampung-biasa", "Nasi Kampung Biasa", "Makanan", 15000, "Nasi Kampung Biasa.png"],
+  ["martabak-mie", "Martabak Mie", "Camilan", 15000, "Martabak Mie.png"],
+  ["nugget", "Nugget", "Camilan", 15000, "nugget-stock.jpg"],
+  ["kentang-goreng", "Kentang Goreng", "Camilan", 15000, "kentang-goreng.jpg"],
+  ["tempe-goreng", "Tempe Goreng", "Camilan", 10000, "tempe-goreng.jpg"],
+  ["kacang-rebus", "Kacang Rebus", "Camilan", 5000, "Kacang Rebus.png"],
+  ["tahu-walik", "Tahu Walik", "Camilan", 15000, "Tahu Walik.png"],
+  ["udang-tepung", "Udang Tepung", "Camilan", 25000, "udang-tepung.jpg"],
+  ["tortilla-ayam-mini", "Tortilla Ayam Mini", "Camilan", 20000, "Tortilla Ayam Mini.png"],
+  ["tortilla-daging", "Tortilla Daging", "Camilan", 25000, "Tortilla Daging.png"],
+  ["risol-ayam-sayur", "Risol Ayam Sayur", "Camilan", 20000, "Risol Ayam Sayur.png"],
+  ["martabak-telur", "Martabak Telur", "Camilan", 12000, "Martabak Telur.png"],
+  ["ekado-ayam", "Ekado Ayam", "Camilan", 21000, "Ekado Ayam.png"],
+  ["lumpia-kulit-tahu", "Lumpia Kulit Tahu", "Camilan", 22000, "Lumpia Kulit Tahu.png"],
+  ["roti-canai-original", "Roti Canai Original", "Camilan", 10000, "01_Roti_Canai_Original.png"],
+  ["roti-canai-susu", "Roti Canai Susu", "Camilan", 13000, "02_Roti_Canai_Susu.png"],
+  ["roti-canai-coklat", "Roti Canai Coklat", "Camilan", 13000, "03_Roti_Canai_Coklat.png"],
+  ["roti-canai-susu-keju", "Roti Canai Susu Keju", "Camilan", 15000, "04_Roti_Canai_Susu_Keju.png"],
+  ["roti-canai-coklat-keju", "Roti Canai Coklat Keju", "Camilan", 15000, "05_Roti_Canai_Coklat_Keju.png"],
+  ["roti-canai-gula-keju", "Roti Canai Gula Keju", "Camilan", 13000, "06_Roti_Canai_Gula_Keju.png"],
+  ["roti-canai-komplit", "Roti Canai Komplit", "Camilan", 18000, "Roti Canai Komplit.png"],
+  ["roti-canai-keju", "Roti Canai Keju", "Camilan", 13000, "07_Roti_Canai_Keju.png"],
+  ["roti-canai-milo", "Roti Canai Milo", "Camilan", 15000, "08_Roti_Canai_Serbuk_Susu_Milo.png"],
+  ["puding-telur", "Puding Telur (Setengah Matang)", "Camilan", 10000, "Puding Telur Setengah Matang.png"],
+  ["es-agarasa", "Es Agarasa", "Camilan", 15000, "Es Agarasa.png"],
+  ["strawberry-nut", "Strawberry Nut (Strawberry Kacang Ijo)", "Camilan", 20000, "Strawberry Nut.png"],
+  ["donat-barsela", "Donat Barsela", "Camilan", 8000, "Donat Barsela.png"],
+  ["fruity-beer", "Fruity Beer", "Minuman", 32000, "Fruity Beer.png"],
+  ["telang-rempah-grass", "Telang Rempah Grass", "Minuman", 25000, "Telang Rempah Grass.png"],
+  ["original-rempah-grass", "Original Rempah Grass", "Minuman", 20000, "Original Rempah Grass.png"],
+  ["teh-tarik-rempah", "Teh Tarik Rempah", "Minuman", 18000, "Teh Tarik Rempah.png"],
+  ["telang-smoothies", "Telang Smoothies", "Minuman", 18000, "Telang-Smoothies.png"],
+  ["kopi-hitam-panas", "Kopi Hitam (Panas)", "Minuman", 7000, "kopi-hitam.jpg"],
+  ["kopi-hitam-es", "Kopi Hitam (Es)", "Minuman", 9000, "Kopi Hitam Es.png"],
+  ["kopi-sanger-panas", "Kopi Sanger (Panas)", "Minuman", 8000, "Kopi Sanger Panas.png"],
+  ["kopi-sanger-es", "Kopi Sanger (Es)", "Minuman", 10000, "Kopi Sanger Es.png"],
+  ["kopi-coklat-panas", "Kopi Coklat (Panas)", "Minuman", 16000, "Kopi Coklat Panas.jpg"],
+  ["kopi-coklat-es", "Kopi Coklat (Es)", "Minuman", 18000, "Kopi Coklat Es.png"],
+  ["chocolate-drink-panas", "Chocolate Drink (Panas)", "Minuman", 14000, "Chocolate Drink Panas.png"],
+  ["chocolate-drink-es", "Chocolate Drink (Es)", "Minuman", 16000, "Chocolate Drink Es.png"],
+  ["teh-tarik-panas", "Teh Tarik (Panas)", "Minuman", 16000, "Teh Tarik Panas.png"],
+  ["teh-tarik-es", "Teh Tarik (Es)", "Minuman", 18000, "Teh Tarik Dingin.png"],
+  ["teh-hijau-tarik-panas", "Teh Tarik Hijau (Panas)", "Minuman", 18000, "Teh Tarik Hijau Panas.png"],
+  ["teh-hijau-tarik-es", "Teh Tarik Hijau (Es)", "Minuman", 20000, "Teh Tarik Hijau Dingin.png"],
+  ["milo-malaysia-panas", "Milo Malaysia (Panas)", "Minuman", 11000, "Milo Malaysia Panas.png"],
+  ["milo-malaysia-es", "Milo Malaysia (Es)", "Minuman", 13000, "Milo Malaysia Dingin.png"],
+  ["teh-hijau-panas", "Teh Hijau (Panas)", "Minuman", 8000, "Teh Hijau Panas.png"],
+  ["teh-hijau-es", "Teh Hijau (Es)", "Minuman", 10000, "Teh Hijau Dingin.png"],
+  ["teh-aceh-panas", "Teh Aceh (Panas)", "Minuman", 5000, "Teh Aceh Panas.png"],
+  ["teh-aceh-es", "Teh Aceh (Es)", "Minuman", 7000, "Teh Aceh Dingin.png"],
+  ["susu-kambing-panas", "Susu Kambing (Panas)", "Minuman", 10000, "Susu Kambing Panas.png"],
+  ["susu-kambing-es", "Susu Kambing (Es)", "Minuman", 12000, "Susu Kambing Dingin.png"],
+  ["susu-soya", "Susu Soya", "Minuman", 15000, "Susu Soya.png"],
+  ["Nasi Ayam Sambal MAtah", "Nasi Ayam Sambal Matah", "Makanan", 25000, "Nasi Ayam Sambal Matah.jpg"],
+  
+
+
+  
+
+
+
+
+].map(([id, name, category, price, photo]) => ({
+  id,
+  name,
+  category,
+  description: `${name} pilihan Barsella.`,
+  price,
+  image: photo.startsWith("../") ? `./index_files/${photo.slice(3)}` : `./index_files/menu-items/${photo}`,
+  alt: name,
+  popular: false,
+}));
+
+menuItems.push(...restoredMenuItems);
 
 const menuGrid = document.querySelector("#menu-grid");
 const searchInput = document.querySelector("#menu-search");
@@ -128,7 +164,7 @@ function renderMenu() {
       (item) => `
         <article class="menu-card">
           <div class="card-image-wrap">
-            <img class="card-image" src="${item.image}" alt="${item.alt}" loading="lazy" />
+            <img class="card-image${item.id === "telang-smoothies" ? " card-image--telang-smoothies" : ""}" src="${item.image}" alt="${item.alt}" loading="lazy" />
             ${item.popular ? '<span class="popular-tag">Paling disuka</span>' : ""}
           </div>
           <div class="card-content">

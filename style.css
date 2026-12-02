@@ -1,13 +1,13 @@
 :root {
   color-scheme: light;
-  --paper: #ffffff;
-  --white: #fffefa;
-  --ink: #292b22;
-  --muted: #77796d;
-  --green: #906144;
+  --paper: #6e3262;
+  --white: #ffffff;
+  --ink: #181317;
+  --muted: #000000;
+  --green: #a96c47;
   --green-dark: #966132;
   --orange: #e48b55;
-  --line: #e8e5db;
+  --line: #ffffff;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
@@ -61,8 +61,8 @@ button { color: inherit; }
 .brand-name { font-family: var(--serif); font-size: 20px; font-weight: 700; letter-spacing: -.8px; }
 .brand-name span { color: #c67b2a; font-weight: 500; }
 .header-links { display: flex; align-items: center; gap: 36px; margin-left: auto; margin-right: 40px; }
-.header-link { color: #626458; font-size: 13px; transition: color .2s; }
-.header-link:hover { color: var(--green); }
+.header-link { color: #fff; font-size: 13px; transition: color .2s; }
+.header-link:hover { color: #fff; }
 .cart-button {
   display: inline-flex;
   align-items: center;
@@ -204,13 +204,13 @@ h1, h2, p { margin-top: 0; }
   border: 1px solid transparent;
   border-radius: 5px;
   background: transparent;
-  color: #77796d;
+  color: #000;
   cursor: pointer;
   font-size: 11px;
   transition: background .2s, color .2s, border-color .2s;
 }
-.category-button:hover { color: var(--green); }
-.category-button.active { border-color: var(--green); background: var(--green); color: white; }
+.category-button:hover { color: #000; }
+.category-button.active { border-color: var(--green); background: var(--green); color: #000; }
 .search-box {
   display: flex;
   width: 205px;
@@ -221,7 +221,7 @@ h1, h2, p { margin-top: 0; }
   padding: 0 11px;
   border: 1px solid #e2dfd5;
   border-radius: 5px;
-  color: #85877c;
+  color: #c8cbbd;
   background: #fbfaf6;
 }
 .search-box svg { width: 16px; }
@@ -232,6 +232,7 @@ h1, h2, p { margin-top: 0; }
 .menu-card:hover { transform: translateY(-4px); box-shadow: 0 14px 28px rgba(55, 59, 43, .08); }
 .card-image-wrap { position: relative; height: 170px; overflow: hidden; background: #eeece4; }
 .card-image { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.card-image--telang-smoothies { object-fit: contain; object-position: center; }
 .menu-card:hover .card-image { transform: scale(1.045); }
 .popular-tag {
   position: absolute;
@@ -296,7 +297,7 @@ h1, h2, p { margin-top: 0; }
   justify-content: space-between;
   margin: auto;
   border-top: 1px solid var(--line);
-  color: #86877e;
+  color: #ffffff;
   font-size: 10px;
 }
 .footer-brand { color: var(--ink); }
@@ -403,6 +404,11 @@ h1, h2, p { margin-top: 0; }
   height: 60px;
   object-fit: contain;
   border-radius: 50%;
+}
+.footer-brand .brand-logo {
+  width: 45px;
+  height: 60px;
+  object-fit: contain;
 }
 
 
